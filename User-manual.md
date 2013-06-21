@@ -1,1 +1,1 @@
-==SlingBeans user manual==
+sss
