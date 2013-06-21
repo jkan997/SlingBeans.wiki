@@ -5,6 +5,7 @@ SlingBeans is an plugin for NetBeans API that allows easy creation and maintanec
 ### Sling Explorer
 
 Sling Explorer is a panel that uses NetBeans native treas to display Sling/JCR content repository tree. At architectural level is uses typical Sling call to retrieve data and metadata of repository elemenents.
+
 ![screen shot 2013-06-21 at 4 21 58 pm](https://f.cloud.github.com/assets/1453540/687560/5d2577f4-da7f-11e2-9d70-1485517586da.png)
 
 ###  Sling Checkout
