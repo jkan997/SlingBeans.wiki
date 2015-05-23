@@ -1,5 +1,5 @@
-# Resource Tree Explorer (aka SlingExplorer)
+## Resource Tree Explorer (aka SlingExplorer)
 
-# Property Editory (aka SlingProperties)
+## Property Editory (aka SlingProperties)
 
-# Maven Content Project assistant
+## Maven Content Project assistant
