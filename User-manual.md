@@ -1,5 +1,5 @@
 ## Resource Tree Explorer (aka Sling Explorer)
-* Goto SlingExplorer tab
+* Goto Sling Explorer tab
 * Click connect
 * Enter credentials of your server WITH PORT ie. http://127.0.0.1:4502/
 * Right now you can browser repo and remove nodes, edit text one etc.
