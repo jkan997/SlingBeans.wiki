@@ -16,6 +16,12 @@
 * You need to install RemoteLog package prior installing
 * This package is only intented to be used inside development enviroments
 
+## AEM functions
+* It is possible to fire AEM Workflow on selected node
+* It is possible to open Workflow console
+* You can open selected node in CRX DE Lite
+* You can open selected node as the web page
+
 ## Maven Content Project assistant
 * When you open Maven project with Content inside you will see nice tree of the fragment of repository covered by this project
 * You can see attributes of the nodes in Sling Properties (editing comming soon - if you need it add your comment to this issue)
