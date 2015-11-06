@@ -19,8 +19,8 @@
 * Add debugging to server
 
 `CQ_DEBUG_PORT=50505
-
-CQ_JVM_OPTS="-Xdebug -Xnoagent -Xrunjdwp:transport=dt_socket,address=$CQ_DEBUG_PORT,server=y,suspend=n $CQ_JVM_OPTS"`
+CQ_JVM_OPTS="-Xdebug -Xnoagent -Xrunjdwp:transport=dt_socket,address=$CQ_DEBUG_PORT,server=y,suspend=n $CQ_JVM_OPTS"
+`
 
 # Maven - adding project archetype
 * Clone archetype GI repo
