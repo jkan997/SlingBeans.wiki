@@ -22,8 +22,8 @@
 CQ_JVM_OPTS="-Xdebug -Xnoagent -Xrunjdwp:transport=dt_socket,address=$CQ_DEBUG_PORT,server=y,suspend=n $CQ_JVM_OPTS"
 `
 
-# Maven - adding project archetype
-* Clone archetype GI repo
-* Clean and build
+# NetBeans sample project
+* Create AEM Project, using New Project -> Maven -> AEM Project (in search box)
+
 
 # Creating sample Maven project
